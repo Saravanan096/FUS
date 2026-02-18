@@ -1,0 +1,592 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= Navbar ================= */
+.navbar {
+  height: 90px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Professional Logo Text */
+.logo-text {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #1f2937;
+  text-transform: uppercase;
+}
+
+.logo-text::after {
+  content: "";
+  display: block;
+  width: 65%;
+  height: 4px;
+  background: #6e8b3d;
+  margin-top: 6px;
+  border-radius: 3px;
+}
+
+/* Sign In / Sign Up */
+.nav-actions {
+  display: flex;
+  gap: 22px;
+}
+
+.nav-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.nav-btn.signup {
+  background: #6e8b3d;
+  color: white;
+  padding: 12px 26px;
+  border-radius: 8px;
+}
+
+/* ================= Hero Section ================= */
+.hero {
+  height: calc(100vh - 90px);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+
+/* Centered Content */
+.hero-content {
+  color: white;
+  max-width: 900px;
+}
+
+/* Bigger Heading */
+.hero-content h1 {
+  font-size: 72px;
+  line-height: 1.15;
+  margin-bottom: 30px;
+  font-weight: 800;
+}
+
+.hero-content span {
+  color: #d9f99d;
+}
+
+/* Centered Description */
+.hero-content p {
+  font-size: 26px;
+  margin-bottom: 35px;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+/* ================= Professional Steps ================= */
+.steps {
+  background: rgba(255, 255, 255, 0.18);
+  padding: 30px 40px;
+  border-radius: 14px;
+  margin-bottom: 45px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.steps h3 {
+  margin-bottom: 18px;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.steps ol {
+  list-style: none;
+  padding: 0;
+}
+
+.steps li {
+  font-size: 20px;
+  margin-bottom: 12px;
+  padding-left: 28px;
+  position: relative;
+}
+
+/* Step numbers (professional look) */
+.steps li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #d9f99d;
+  font-weight: bold;
+}
+
+/* ================= Upload Button ================= */
+.hero-btn {
+  background: #6e8b3d;
+  border: none;
+  padding: 18px 48px;
+  font-size: 20px;
+  font-weight: 700;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+}
+.btn-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* space between buttons */
+}
+/* ================= LOGIN PAGE ================= */
+
+.login-page {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+}
+
+/* LEFT IMAGE */
+.login-left {
+  background-color: #ffffff;
+}
+
+/* RIGHT PANEL */
+.login-right {
+  background: #0b72e7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* LOGIN CARD */
+.login-card {
+  background: white;
+  width: 400px;
+  padding: 45px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* TEXT */
+.login-card h1 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* INPUTS */
+.login-card input {
+  width: 100%;
+  padding: 16px 18px;
+  margin-bottom: 18px;
+  border-radius: 30px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  outline: none;
+}
+
+/* BUTTON */
+.login-btn {
+  width: 100%;
+  padding: 16px;
+  background: #0b72e7;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+/* EXTRA TEXT */
+.forgot-text {
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+  margin-bottom: 18px;
+}
+
+.register-text {
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+.register-text span {
+  color: #0b72e7;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  background: transparent;
+  border: none;
+  font-size: 15px;
+  color: #0b72e7;
+  cursor: pointer;
+}
+
+/* ================= REGISTER PAGE ================= */
+
+.register-page {
+  height: 100vh;
+  background: linear-gradient(135deg, #0b72e7, #004aad);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-card {
+  background: white;
+  width: 420px;
+  padding: 45px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.3);
+}
+
+.register-card h1 {
+  font-size: 34px;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.register-subtitle {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.register-card input {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 18px;
+  border-radius: 30px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 16px;
+  background: #0b72e7;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.error-text {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.login-link {
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.login-link span {
+  color: #0b72e7;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+/* ===== PAGE TRANSITIONS ===== */
+.page {
+  position: fixed;
+  inset: 0;
+  background: white;
+  z-index: 100;
+}
+
+/* MacBook-style (right → left) */
+.slide-right {
+  animation: slideFromRight 0.50s ease-out forwards;
+}
+
+@keyframes slideFromRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Bottom → top */
+.slide-up {
+  animation: slideFromBottom 0.50s ease-out forwards;
+}
+
+@keyframes slideFromBottom {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* ================= USER DROPDOWN ================= */
+
+.dropdown {
+  position: absolute;
+  top: 90px;
+  right: 80px;
+  background: #e2e9e5;          /* green background */
+  width: 220px;                 /* increased width */
+  border-radius: 14px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.3);
+  padding: 14px 0;              /* more vertical space */
+  z-index: 200;
+}
+
+/* Dropdown items */
+.dropdown p {
+  padding: 16px 24px;           /* increased item size */
+  margin: 0;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  color: #464747;               /* dark green text */
+  transition: all 0.2s ease;
+}
+
+/* Hover effect */
+.dropdown p:hover {
+  background: #a9e491;          /* white on hover */
+  color: #ebf0eb;               /* green text */
+}
+
+/* Optional divider look */
+.dropdown p:not(:last-child) {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* ================= UPLOAD SECTION ================= */
+
+.upload-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0fdf4, #ecfeff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* Card */
+.upload-card {
+  background: #ffffff;
+  width: 460px;
+  padding: 40px 35px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Heading */
+.upload-card h2 {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #064e3b;
+}
+
+/* Subtitle */
+.upload-card p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* File input */
+.upload-card input[type="file"] {
+  width: 100%;
+  padding: 22px;
+  border: 2px dashed #10b981;
+  border-radius: 12px;
+  background: #f0fdf4;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-card input[type="file"]:hover {
+  background: #ecfdf5;
+  border-color: #059669;
+}
+
+/* Upload button */
+.upload-btn {
+  margin-top: 25px;
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #065f46, #047857);
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.upload-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(6, 95, 70, 0.35);
+}
+
+/* Message */
+.info-text {
+  margin-top: 18px;
+  font-weight: 600;
+  color: #065f46;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= SEARCH SECTION ================= */
+
+.search-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0fdf4, #ecfeff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* Card */
+.search-card {
+  background: #ffffff;
+  width: 650px;                /* ⬆ increased once */
+  padding: 40px 35px;
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Heading */
+.search-card h2 {
+  font-size: 30px;
+  font-weight: 800;
+  color: #064e3b;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.search-card p {
+  text-align: center;
+  font-size: 20px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* ================= BIG INPUT (FIXED) ================= */
+
+.search-card input[type="text"] {
+  width: 100%;
+  height: 64px;               /* ✅ FORCE HEIGHT */
+  padding: 0 22px;            /* Horizontal padding only */
+  font-size: 18px;            /* Bigger text */
+  line-height: 64px;          /* Vertically center text */
+  border-radius: 16px;
+  border: 2px solid #d1fae5;
+  outline: none;
+  margin-bottom: 22px;
+  box-sizing: border-box;     /* ✅ IMPORTANT */
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Focus effect */
+.search-card input[type="text"]:focus {
+  border-color: #10b981;
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+}
+
+/* Button */
+.search-btn {
+  width: 100%;
+  padding: 16px;
+  font-size: 17px;
+  font-weight: 700;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #065f46, #047857);
+  color: white;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(6, 95, 70, 0.35);
+}
+
+/* File List */
+.file-list {
+  margin-top: 30px;
+}
+
+/* File Card */
+.file-card {
+  background: #f0fdf4;
+  border: 1px solid #d1fae5;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
