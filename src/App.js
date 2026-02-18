@@ -78,7 +78,7 @@ function App() {
     formData.append("username", user.username);
 
     try {
-      const res = await fetch("http://localhost:5000/api/upload", {
+     const res = await fetch("https://backend-27qv.onrender.com/api/upload", {
         method: "POST",
         body: formData
       });
@@ -97,8 +97,9 @@ function App() {
 
     try {
       const res = await fetch(
-        `http://localhost:5000/api/files/${searchUser}`
-      );
+  `https://backend-27qv.onrender.com/api/files/${searchUser}`
+);
+
       const data = await res.json();
       setFiles(data);
     } catch {
@@ -223,7 +224,7 @@ function App() {
               <div key={file._id} className="file-card">
                 <p>{file.originalName}</p>
                 <a
-                  href={`http://localhost:5000${file.path}`}
+                  href={`https://backend-27qv.onrender.com${file.path}`}
                   target="_blank"
                   rel="noreferrer"
                 >

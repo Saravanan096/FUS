@@ -9,7 +9,7 @@ function Search() {
     if (!username) return;
 
     const res = await fetch(
-      `http://localhost:5000/api/files/${username}`
+      `https://backend-27qv.onrender.com/api/files/${username}`
     );
     const data = await res.json();
     setFiles(data);
@@ -37,7 +37,7 @@ function Search() {
             <div key={file._id} className="file-card">
               <p>{file.originalName}</p>
               <a
-                href={`http://localhost:5000${file.path}`}
+                href={`https://backend-27qv.onrender.com${file.path}`}
                 target="_blank"
                 rel="noreferrer"
               >
